@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>KB Chat UI</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Prompting Methodologies</h1>
+
+      <label for="prompt">Enter your prompt</label>
+      <textarea id="prompt" placeholder="Describe the image or ask a question..."></textarea>
+
+      <div class="actions">
+        <button id="send">Send</button>
+        <button id="clear">Clear</button>
+      </div>
+
+      <section>
+        <h2>Response</h2>
+        <pre id="response" class="response">(response will appear here)</pre>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
